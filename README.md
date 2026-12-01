@@ -1,32 +1,7 @@
 # webserver-workshop
 Ubuntu Desktop webserver workshop with Nginx, DNS, and HTTPS.
 
-
-# PARTICIPANT HANDS-ON GUIDE
-
-Ubuntu Desktop 24.04 LTS | Linux | Nginx | DNS | HTTPS | Reverse Proxy
 Adaptive Network Laboratory, Telkom University
-English edition · Chongqing workshop · 2026
-
-## HOW TO USE THIS GUIDE
-
-Work inside the Ubuntu Desktop VM imported from the instructor-provided OVA.
-Open Terminal with Ctrl+Alt+T, or open Show Apps and search for Terminal.
-Use Ctrl+Shift+C and Ctrl+Shift+V to copy and paste in Terminal.
-If a VirtualBox shortcut is intercepted, open Terminal from Show Apps.
-Run Linux commands in Ubuntu Terminal, not Windows PowerShell.
-Use Firefox inside Ubuntu for the main browser exercises.
-Run one command block at a time and wait for it to finish.
-When sudo asks for your password, typing produces no visible characters.
-Copy commands without a prompt symbol. Do not copy explanatory paragraphs.
-In the TXT edition, copy file contents only between BEGIN FILE CONTENT and
-END FILE CONTENT. Exclude both marker lines.
-The personal blog is one self-contained index.html file with embedded CSS.
-Its complete source is included in Chapter 7. No separate images, fonts,
-or scripts are required, and the saved page can be served offline.
-GitHub access and package installation require a working internet connection.
-The instructor supplies the GitHub repository URL and the workshop password.
-A local copy of this guide is also in /home/ubuntu/workshop/docs/.
 
 ## LAB SETTINGS
 
@@ -112,38 +87,6 @@ Print the username of the current shell. The prepared account is ubuntu.
 whoami
 ```
 
-### su - Switch user
-
-Open a login shell as the ubuntu account. Enter the account password if
-requested. The final exit returns to the previous shell.
-
-```bash
-su - ubuntu
-whoami
-exit
-```
-
-### sudo -i - Open an administrator shell
-
-Open a root login shell through sudo. whoami shows root. Exit this
-root shell before continuing the other examples.
-
-```bash
-sudo -i
-whoami
-exit
-```
-
-### pwd - Show the current directory
-
-Display the full path. For the prepared account, the practice folder
-is /home/ubuntu/linux-practice.
-
-```bash
-cd ~/linux-practice
-pwd
-```
-
 ### mkdir - Create a directory
 
 Create a folder inside the current directory.
@@ -196,14 +139,6 @@ cp notes.txt before-rename.txt
 mv before-rename.txt after-rename.txt
 ```
 
-### find - Search for a file
-
-Search inside the practice directory and its subdirectories.
-
-```bash
-find ~/linux-practice -name "notes.txt"
-```
-
 ### rmdir - Remove an empty directory
 
 Create an empty sample folder, then remove it.
@@ -238,14 +173,6 @@ List the root account home directory using sudo permission.
 sudo ls /root
 ```
 
-### man - Read a manual
-
-Read the ls manual. Scroll with arrow keys; press q to leave it.
-
-```bash
-man ls
-```
-
 ### rm - Remove a file
 
 Create and delete only this sample file.
@@ -263,14 +190,6 @@ Display the text saved in notes.txt.
 cat notes.txt
 ```
 
-### chown - Change ownership
-
-Set the practice file owner to ubuntu, then inspect the owner.
-
-```bash
-sudo chown ubuntu:ubuntu notes.txt
-ls -l notes.txt
-```
 
 ### apt update - Refresh package information
 
@@ -330,7 +249,7 @@ sudo reboot
 
 ## CHAPTER 4 - INSTALL AND CHECK NGINX
 
-### 4.1 Install Nginx
+### 4.1 Install Nginx (skip if already install)
 
 ```bash
 sudo apt update
