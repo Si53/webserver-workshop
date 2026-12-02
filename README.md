@@ -361,7 +361,7 @@ sudo nano /etc/bind/zones/db.netschool2026.com
 ```
 
 ```dns
-$TTL 300
+$TTL 3600
 @   IN  SOA ns1.netschool2026.com. hostmaster.netschool2026.com. (
         2026120101 ; Serial: increase after editing this zone
         3600       ; Refresh
@@ -387,7 +387,7 @@ sudo nano /etc/bind/zones/db.192.168.56
 ```
 
 ```dns
-$TTL 300
+$TTL 3600
 @   IN  SOA ns1.netschool2026.com. hostmaster.netschool2026.com. (
         2026120101 ; Serial: increase after editing this zone
         3600       ; Refresh
