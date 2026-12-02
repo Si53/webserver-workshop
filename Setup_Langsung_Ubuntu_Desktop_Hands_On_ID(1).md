@@ -38,15 +38,6 @@ Host-only tetap disiapkan meskipun seluruh latihan utama dikerjakan dari Desktop
 
 ## 2. Konfigurasi jaringan di VirtualBox pada Windows
 
-### 2.1 Matikan VM dengan normal
-
-Jika VM masih berjalan, simpan pekerjaan lalu jalankan dari Terminal Ubuntu:
-
-```bash
-sudo poweroff
-```
-
-Tunggu status VM menjadi **Powered Off** di VirtualBox Manager.
 
 ### 2.2 Buat atau pilih jaringan Host-only
 
